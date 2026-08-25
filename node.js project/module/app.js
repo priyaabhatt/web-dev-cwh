@@ -6,4 +6,4 @@
 //new for es6
 
 import {add} from "./mac.js"
-console.log (add(5,8))
+console.log ( add(5,8))
