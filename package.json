@@ -14,5 +14,12 @@
     "lodash": "^4.18.1"
   },
   "keywords": [],
-  "devDependencies": {}
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priyaabhatt/web-dev-cwh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/priyaabhatt/web-dev-cwh/issues"
+  },
+  "homepage": "https://github.com/priyaabhatt/web-dev-cwh#readme"
 }
