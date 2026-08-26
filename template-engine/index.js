@@ -11,9 +11,9 @@ app.get('/', (req, res) => {
     //database data is fetched -> fetch how many users enrolled in our product
     //use ejs.co for template engines
 
-    let no = 56
+    let users = ["priya", "aman", "dhoni", "virat"]
 
-    res.render("index", {no: no})
+    res.render("index", {users: users})
 })
 
 app.listen(port, () => {

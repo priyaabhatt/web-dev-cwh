@@ -1,14 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>users enrolles</title>
 </head>
+
 <body>
 
     <!-- dynamicall show how many people enroled in our course from database  -->
 
-    <%= no %> users enrolled in this course
+    <%= users.length %> total enrolled in this course and their names are
+        <ul>
+            <% for (let user of users) { %>
+                <li><%= user %></li>
+                <%
+            } %>
+        </ul>
 </body>
+
 </html>
