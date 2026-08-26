@@ -10,3 +10,4 @@ export function add (a,b,c){
    c = a+b
     return c
  }
+console.lo
