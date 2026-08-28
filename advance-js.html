@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>this is a new chapter</h1>
+        <p>this is a new chapter and we are almost done with it.</p>
+        <button id="btn">click me</button>
+
+        <form action="">
+            <input id="name" type="text" name="" value="">
+            <input id="submit" onclick="get()" type="submit" value="submit">
+        </form>
+    </div>
+
+    <script>
+
+        const v = localStorage.getItem ("name")
+        if (v) {
+            document.getElementById ("name").value = v
+        }
+        document.getElementsByTagName("form")[0].addEventListener('submit', (e) => {
+            e.preventDefault()
+            const value = document.getElementById("name").value
+            localStorage.setItem("name", value)
+
+        })
+
+    </script>
+</body>
+
+</html>

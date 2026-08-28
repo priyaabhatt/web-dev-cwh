@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>innerHTML and Value</title>
+</head>
+<body>
+    <div id="a">
+        hello this is my form
+    </div>
+    <div class="container">
+        <form action="">
+            <input type="text" id="inputField" value="priya">
+            <input type="submit" value="submit">
+
+        </form>
+    </div>
+
+    <script>
+        const welcome = document.getElementById("a")
+        console.log (welcome)
+        welcome.innerHTML = "<h2>Welcome, Priya!</h2>"
+    </script>
+</body>
+</html>

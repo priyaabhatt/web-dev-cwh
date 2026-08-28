@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attritbute and classes</title>
+    <style>
+        .pr {
+            background-color: yellow;
+                width: 400px;
+                height: 300px;
+                border: 2px solid black;
+                padding: 24px;
+        }
+
+        .bra {
+            background-color: rgb(144, 0, 255);
+            width: 400px;
+                height: 300px;
+                padding: 24px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class ="a">
+        hello this is a new chapter and we are almost done with it.
+    </div>
+
+    <img id="image" src="https://mamp.one/wp-content/uploads/2024/09/image-resources2.jpg" alt="IMAGE HERE" >
+<button onClick="func1()"> remove color </button>
+
+
+<script>
+    
+    const img = document.getElementById("image")
+    img.classList.add("pr")
+
+    function func1() {
+        // img.classList.remove("pr")
+        // img.classList.add("bra")
+
+        img.classList.toggle("pr")
+
+        if (img.classList.contains ("pr")) {
+            document.getElementsByTagName("button")[0].innerText = "remove color"
+        } else {
+            document.getElementsByTagName("button")[0].innerText = "change color"
+        }
+
+        
+
+
+    }
+
+</script>
+
+</body>
+</html>
